@@ -1,9 +1,8 @@
 # AWS Certified Cloud Practitioner Mock Exam Answers
 
-Student Name: Gerald Amoafo
+Student Name: Osei Poku Amoafo
 
 ## Answers
-
 1. d
 2. a
 3. d
